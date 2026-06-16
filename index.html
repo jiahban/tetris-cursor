@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>테트리스</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>테트리스</h1>
+    </header>
+
+    <main class="game-area">
+      <section class="board-section">
+        <div id="game-board" class="game-board" aria-label="테트리스 게임 보드"></div>
+      </section>
+
+      <aside class="info-panel">
+        <div class="score-box">
+          <h2>점수</h2>
+          <p id="score" class="score-value">0</p>
+          <h2 class="timer-label">시간</h2>
+          <p id="timer" class="timer-value">00:00</p>
+          <p id="game-status" class="game-status" aria-live="polite"></p>
+        </div>
+
+        <div class="button-group">
+          <button id="start-btn" type="button">시작</button>
+          <button id="restart-btn" type="button">재시작</button>
+        </div>
+
+        <div class="control-pad" aria-label="블록 조작">
+          <button id="rotate-btn" type="button" aria-label="회전">↑</button>
+          <div class="control-pad-row">
+            <button id="move-left-btn" type="button" aria-label="왼쪽 이동">←</button>
+            <button id="soft-drop-btn" type="button" aria-label="한 칸 내리기">↓</button>
+            <button id="move-right-btn" type="button" aria-label="오른쪽 이동">→</button>
+          </div>
+          <button id="hard-drop-btn" type="button" aria-label="즉시 낙하">즉시 낙하</button>
+        </div>
+
+        <div class="controls-guide">
+          <h2>조작법</h2>
+          <ul>
+            <li><kbd>←</kbd> 왼쪽 이동</li>
+            <li><kbd>→</kbd> 오른쪽 이동</li>
+            <li><kbd>↓</kbd> 한 칸 빠르게 내리기</li>
+            <li><kbd>↑</kbd> 회전 (충돌 시 취소)</li>
+            <li><kbd>Space</kbd> hard drop (즉시 낙하)</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
